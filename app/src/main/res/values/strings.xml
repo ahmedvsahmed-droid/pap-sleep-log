@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">PAP Sleep Log</string>
+    <string name="channel_recording_name">Sleep Log Status</string>
+    <string name="channel_recording_desc">Local status notifications for PAP Sleep Log.</string>
+    <string name="notification_recording_title">PAP Sleep Log</string>
+    <string name="disclaimer_clinical">PAP Sleep Log is an independent, read-only personal sleep log viewer. It is NOT a medical device and does not diagnose, treat, cure, or prevent any medical condition. Always consult a qualified healthcare professional for medical advice, diagnosis, or therapy changes. Not affiliated with or endorsed by any PAP device manufacturer.</string>
+    <string name="firmware_unvalidated_warning">Imported file format partially recognized. Some fields may be unavailable.</string>
+    <string name="advisory_insufficient_data">Import additional nights from your SD card to view longitudinal trends.</string>
+    <string name="advisory_leak_first">Elevated mask leak detected in imported log data.</string>
+    <string name="advisory_central_warning">Central apnea events noted in imported log data. Discuss with your sleep specialist.</string>
+    <string name="advisory_central_tecsa_note">Imported log contains central event trends. Share factual logs with your clinician for review.</string>
+    <string name="action_stop_recording">Close</string>
+</resources>
